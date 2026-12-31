@@ -1,0 +1,8 @@
+{
+  "contentVersion": 1,
+  "latestVersionCode": 21,
+  "latestVersionName": "2.1",
+  "apkUrl": "https://github.com/mohammadsadik1505/QCK_updates/releases/download/v2.1/qck-2.1.apk",
+  "patchUrl": "https://raw.githubusercontent.com/mohammadsadik1505/QCK_updates/main/v2.1/patch.json",
+  "enableDifficultyRescore": true
+}
